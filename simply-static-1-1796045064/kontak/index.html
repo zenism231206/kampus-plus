@@ -99,14 +99,13 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 
 
-<p class="wp-block-paragraph"><code>    <form method="post" action="/wp-admin/admin-post.php" class="flex flex-col gap-space-md">
-        <input type="hidden" name="action" value="kp_contact">
-        <input type="hidden" id="_wpnonce" name="_wpnonce" value="064fad9b32"><input type="hidden" name="_wp_http_referer" value="/wordpress/kontak/">        <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
-        <label class="flex flex-col gap-1 font-label-md text-label-md">Nama / Komunitas<input required maxlength="100" type="text" name="nama" class="px-space-md py-space-sm rounded-xl bg-surface-container-low font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20"></label>
+<p class="wp-block-paragraph"><code>    <form method="post" action="https://api.web3forms.com/submit" class="flex flex-col gap-space-md">
+        <input type="hidden" name="access_key" value="29547853-352b-4093-ae2b-dffb26a69a6f">
+        <label class="flex flex-col gap-1 font-label-md text-label-md">Nama / Komunitas<input required maxlength="100" type="text" name="name" class="px-space-md py-space-sm rounded-xl bg-surface-container-low font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20"></label>
         <label class="flex flex-col gap-1 font-label-md text-label-md">Email<input required maxlength="100" type="email" name="email" class="px-space-md py-space-sm rounded-xl bg-surface-container-low font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20"></label>
         <label class="flex flex-col gap-1 font-label-md text-label-md">Topik
             <select name="topik" class="px-space-md py-space-sm rounded-xl bg-surface-container-low font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20"><option>Kirim tulisan / artikel</option><option>Partner event &amp; media</option><option>Pasang loker magang</option><option>Campus ambassador</option><option>Lainnya</option></select></label>
-        <label class="flex flex-col gap-1 font-label-md text-label-md">Pesan<textarea required maxlength="2000" rows="5" name="pesan" class="px-space-md py-space-sm rounded-xl bg-surface-container-low font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20 resize-none"></textarea></label>
+        <label class="flex flex-col gap-1 font-label-md text-label-md">Pesan<textarea required maxlength="2000" rows="5" name="message" class="px-space-md py-space-sm rounded-xl bg-surface-container-low font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20 resize-none"></textarea></label>
         <button type="submit" class="self-end bg-primary-container text-on-primary font-label-lg text-label-lg px-space-xl py-space-md rounded-full shadow-md hover:-translate-y-0.5 transition-all">Kirim Pesan</button>
     </form>
     </code></p>
